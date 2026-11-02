@@ -104,7 +104,9 @@ automation:
         Claude Code) only moved the statement into Challenge.lean, replaced the
         formal-conjectures import with a verbatim copy of LargestInducedTree.lean,
         wrote the final theorem's type explicitly and removed audit-only
-        `#print axioms` lines; no proof was changed.
+        `#print axioms` lines, and moved the project from Lean/Mathlib v4.33.1
+        (used during proof search) to v4.35.0, which compiled without any change;
+        no proof was changed.
   spend_usd: "subscription-based usage"
   notes: "The Lean proof itself was written by the Archon agent loop; no human wrote proof code."
 

@@ -51,7 +51,7 @@ The mathematics is Gebendorfer's. This repository only checks it in Lean.
 
 ## Checking
 
-Lean `v4.33.1`, Mathlib `v4.33.1`.
+Lean `v4.35.0`, Mathlib `v4.35.0`.
 
 ```bash
 lake exe cache get
